@@ -85,5 +85,5 @@ pip install torch torchvision numpy pandas scikit-learn scipy Pillow
 
 Raw microwave scattering arrays and DMAS maps supporting this study will be archived in a persistent repository (Zenodo / OSF). Replace the placeholder below once the DOI is issued:
 
-* **Dataset DOI:** `https://doi.org/10.5281/zenodo.XXXXXXX` *(placeholder)*
-* **Code Release:** Tag a GitHub release (e.g., `v1.0.0`) linked to Zenodo for archival citation.
+* **Dataset Availibility:** `Available in Dataset.rar` *(placeholder)*
+Wherever you use this dataset or code, please cite our work and do not forget to give us proper credit.

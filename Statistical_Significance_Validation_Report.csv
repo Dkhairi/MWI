@@ -1,0 +1,10 @@
+Proposed Model,Compared Baseline/Ablation,t-Statistic,p-Value,Statistically Significant?
+Proposed_PhysioFusionNet_Full,Benchmark_1D_LSTM_Only,4.4907,1.089970e-02,Yes (p < 0.05)
+Proposed_PhysioFusionNet_Full,Benchmark_2D_ResNet18_Only,0.5345,6.213083e-01,No
+Proposed_PhysioFusionNet_Full,Benchmark_ResNet18_BiLSTM_Full_Concat,1.1952,2.980148e-01,No
+Proposed_PhysioFusionNet_Full,Baseline_1D_Signals_Only,3.1623,3.410942e-02,Yes (p < 0.05)
+Proposed_PhysioFusionNet_Full,Baseline_2D_Images_Only,2.3333,7.995965e-02,No
+Proposed_PhysioFusionNet_Full,Fusion_Without_Cross_Attention,4.0000,1.613009e-02,Yes (p < 0.05)
+Proposed_PhysioFusionNet_Full,SVM,4.0000,1.613009e-02,Yes (p < 0.05)
+Proposed_PhysioFusionNet_Full,Decision_Tree,5.0990,6.987375e-03,Highly Significant (p < 0.01)
+Proposed_PhysioFusionNet_Full,Random_Forest,2.2361,8.900934e-02,No
